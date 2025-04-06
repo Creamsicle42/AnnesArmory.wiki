@@ -8,7 +8,7 @@ Anne's Armory is a mod for Minecraft Forge 1.21.1, which fully overhauls vanilla
 
 Iron and Diamond level equipment is now crafted via the Smithing Upgrade system similar to Netherite.
 
-## Anvil Tweaks
+## [Anvil Tweaks](https://github.com/Creamsicle42/AnnesArmory/wiki/Anvil-Tweaks)
 
 Anvils have been buffed in order to make repairing equipment more economically viable.
 
