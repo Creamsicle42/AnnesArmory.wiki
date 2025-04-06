@@ -4,7 +4,7 @@ Anne's Armory is a mod for Minecraft Forge 1.21.1, which fully overhauls vanilla
 
 # Features
 
-## Altered Tool Progression
+## [Altered Tool Progression](https://github.com/Creamsicle42/AnnesArmory/wiki/Tool-Progression)
 
 Iron and Diamond level equipment is now crafted via the Smithing Upgrade system similar to Netherite.
 
