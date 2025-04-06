@@ -16,6 +16,6 @@ Anvils have been buffed in order to make repairing equipment more economically v
 
 Repair Kits allow you to fix armor on the go.
 
-## Tool Variants
+## [Tool Variants](https://github.com/Creamsicle42/AnnesArmory/wiki/Tool-Variants)
 
 Tool variants allow you to add special abilities to your tools.
